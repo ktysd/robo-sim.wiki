@@ -3,12 +3,6 @@
 
 ※土曜日とかに時間をとって，オンライン使い方講座でもしようかな・・・
 
-### プログラム例
-
-|内容|プログラム|
-|---|---|
-|アフィン変換|[kinem_Affine.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/kinem_Affine.ipynb)|
-|同次変換|[kinem_Hmatrix.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/kinem_Hmatrix.ipynb)|
 
 ### プログラムの実行方法
 
@@ -22,8 +16,15 @@
   * ウェブブラウザ上で，全て作業できます．
   * PCなら恐らく大丈夫．スマホだと表示まわりの不具合がでるかも．
 
-２．《本番》 上記プログラム例のリンクを起動して，実行してください．（全てのコードセルを実行する）
+２．《本番》 下記のプログラム例のリンクをクリックして，演習内容が起動し，実行してください．（全てのコードセルを実行する）
 
+### プログラム例
+
+|内容|プログラム|
+|---|---|
+|アフィン変換|[kinem_Affine.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/kinem_Affine.ipynb)|
+|同次変換|[kinem_Hmatrix.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/kinem_Hmatrix.ipynb)|
+|マニピュレータ|Coming Soon !|
 
 ### 再履修者への注意事項：
   * クラウド方式へ移行するため，2020年からプログラミング言語を変更しました．
