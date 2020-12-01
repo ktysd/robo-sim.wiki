@@ -8,13 +8,13 @@
 - [kinem_Affine.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/kinem_Affine.ipynb)
 - [kinem_Hmatrix.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/kinem_Hmatrix.ipynb)
 
-### 実施方法
+### 入門と実施方法
 
 次の手順で進めてください．
 
 > **ウェブブラウザは Chrome を推奨します！**　※標準ブラウザは不具合を起こすかも知れません．　
 
-１．《実習準備》 実習の準備をします．次のページを開いて，指示に従ってください．動作確認は，Firefox と Chrome で行いました．
+１．《実習準備》 実習の準備をします．次のページを開いて，指示に従ってください．動作確認は，Chrome で行いました．
 * [Python / Colab 超入門](https://github.com/ktysd/python-startup/wiki)
   * プログラミング言語 Python と，その実行環境である Colab について速習し，クラウド環境を整えます．
   * ウェブブラウザ上で，全て作業できます．
