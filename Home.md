@@ -8,7 +8,7 @@
 - [kinem_Affine.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/kinem_Affine.ipynb)
 - [kinem_Hmatrix.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/kinem_Hmatrix.ipynb)
 
-### 入門と実施方法
+### プログラムの実行方法
 
 次の手順で進めてください．
 
