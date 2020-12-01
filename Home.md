@@ -3,10 +3,10 @@
 
 ※土曜日とかに時間をとって，オンライン使い方講座でもしようかな・・・
 
-### テキストのプログラム例
+### プログラム例
 
-- [kinem_Affine.ipynb](https://github.com/ktysd/robo-sim/blob/main/colab/kinem_Affine.ipynb)
-- [kinem_Hmatrix.ipynb](https://github.com/ktysd/robo-sim/blob/main/colab/kinem_Hmatrix.ipynb)
+- [kinem_Affine.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/kinem_Affine.ipynb)
+- [kinem_Hmatrix.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/kinem_Hmatrix.ipynb)
 
 ### 実施方法
 
@@ -23,7 +23,8 @@
 
 ２．《実習本番》 上記プログラム例のリンクを起動して，実行してください．（全てのコードセルを実行する）
 
-* **再履修者への注意事項：**
+
+### 再履修者への注意事項：
   * クラウド方式へ移行するため，2020年からプログラミング言語を変更しました．
 
 ### お知らせ
