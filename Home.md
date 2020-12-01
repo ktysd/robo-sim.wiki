@@ -5,8 +5,10 @@
 
 ### プログラム例
 
-- [kinem_Affine.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/kinem_Affine.ipynb)
-- [kinem_Hmatrix.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/kinem_Hmatrix.ipynb)
+|内容|プログラム|
+|---|---|
+|アフィン変換|[kinem_Affine.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/kinem_Affine.ipynb)|
+|同次変換|[kinem_Hmatrix.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/kinem_Hmatrix.ipynb)|
 
 ### プログラムの実行方法
 
@@ -14,14 +16,14 @@
 
 > **ウェブブラウザは Chrome を推奨します！**　※標準ブラウザは不具合を起こすかも知れません．　
 
-１．《実習準備》 実習の準備をします．次のページを開いて，指示に従ってください．動作確認は，Chrome で行いました．
+１．《準備》 実習の準備をします．次のページを開いて，指示に従ってください．動作確認は，Chrome で行いました．
 * [Python / Colab 超入門](https://github.com/ktysd/python-startup/wiki)
   * プログラミング言語 Python と，その実行環境である Colab について速習し，クラウド環境を整えます．
   * ウェブブラウザ上で，全て作業できます．
   * PCなら恐らく大丈夫．スマホだと表示まわりの不具合がでるかも．
   * 不具合がでたら，アンケートに書いてください！　来年度に役立てます！
 
-２．《実習本番》 上記プログラム例のリンクを起動して，実行してください．（全てのコードセルを実行する）
+２．《本番》 上記プログラム例のリンクを起動して，実行してください．（全てのコードセルを実行する）
 
 
 ### 再履修者への注意事項：
