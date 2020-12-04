@@ -24,7 +24,7 @@
 |---|---|
 |アフィン変換|[kinem_Affine.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/kinem_Affine.ipynb)|
 |同次変換|[kinem_Hmatrix.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/kinem_Hmatrix.ipynb)|
-|マニピュレータ|Coming Soon !|
+|マニピュレータ|[kinem_robo.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/kinem_robo.ipynb)|
 
 ### 再履修者への注意事項：
   * クラウド方式へ移行するため，2020年からプログラミング言語を変更しました．
