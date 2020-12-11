@@ -25,6 +25,7 @@
 |アフィン変換|[kinem_Affine.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/kinem_Affine.ipynb)|実習2.4|
 |同次変換|[kinem_Hmatrix.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/kinem_Hmatrix.ipynb)|実習2.6|
 |マニピュレータ|[kinem_robo.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/kinem_robo.ipynb)|実習2.7|
+|車輪型倒立ロボット|[dynam_wip.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/dynam_wip.ipynb)|実習3.1, 実習3.2|
 
 ### 再履修者への注意事項：
   * クラウド方式へ移行するため，2020年からプログラミング言語を変更しました．
