@@ -27,6 +27,8 @@
 |マニピュレータ|[kinem_robo.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/kinem_robo.ipynb)|実習2.7|
 |車輪型倒立ロボット|[dynam_wip.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/dynam_wip.ipynb)|実習3.1, 実習3.2|
 |床面でバウンドする棒|[dynam_stick.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/dynam_stick.ipynb)|実習3.3|
+|転倒する車輪型倒立ロボット|[dynam_wip_fall_swing.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/dynam_wip_fall_swing.ipynb)|実習3.4|
+|床面に転倒する車輪型倒立ロボット|[dynam_wip_fall_floor.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/dynam_wip_fall_floor.ipynb)|実習3.5|
 
 ### 再履修者への注意事項：
   * クラウド方式へ移行するため，2020年からプログラミング言語を変更しました．
