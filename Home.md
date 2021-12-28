@@ -27,7 +27,7 @@
 |床面でバウンドする棒|[dynam_stick.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/dynam_stick.ipynb)|実習3.3|
 |転倒する車輪型倒立ロボット|[dynam_wip_fall.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/dynam_wip_fall.ipynb)|実習3.4|
 |床面に転倒する車輪型倒立ロボット|[dynam_wip_floor.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/dynam_wip_floor.ipynb)|実習3.5|
-|床面に転倒する車輪型倒立ロボット|[double_wip.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/double_wip.ipynb)|第4部|
+|対戦型ロボット・シミュレータ|[double_wip.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/double_wip.ipynb)|第4部|
 
 ### 再履修者への注意事項：
   * クラウド方式へ移行するため，2020年からプログラミング言語を変更しました．
