@@ -18,6 +18,8 @@
 
 ### プログラム例：
 
+- 2023/11/8: ver2 に更新しました．（Colab仕様変更への対応）
+
 |内容|プログラム|テキストの該当部分|
 |---|---|---|
 |アフィン変換|[kinem_Affine_ver2.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/kinem_Affine_ver2.ipynb)|実習2.4|
