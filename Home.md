@@ -22,7 +22,7 @@
 |---|---|---|
 |アフィン変換|[kinem_Affine_ver2.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/kinem_Affine_ver2.ipynb)|実習2.4|
 |同次変換|[kinem_Hmatrix_ver2.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/kinem_Hmatrix_ver2.ipynb)|実習2.6|
-|マニピュレータ|[kinem_robo.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/kinem_robo.ipynb)|実習2.7|
+|マニピュレータ|[kinem_robo_ver2.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/kinem_robo_ver2.ipynb)|実習2.7|
 |車輪型倒立ロボット|[dynam_wip.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/dynam_wip.ipynb)|実習3.1, 実習3.2|
 |床面でバウンドする棒|[dynam_stick.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/dynam_stick.ipynb)|実習3.3|
 |転倒する車輪型倒立ロボット|[dynam_wip_fall.ipynb](https://colab.research.google.com/github/ktysd/robo-sim/blob/main/colab/dynam_wip_fall.ipynb)|実習3.4|
